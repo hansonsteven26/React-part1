@@ -1,5 +1,13 @@
 import React from 'react';
 
+const Hello = () => {
+  return (
+    <div>
+      <p>Hello World</p>
+    </div>
+  )
+}
+
 const App = () => {
   const now = new Date()
   const a = 10
