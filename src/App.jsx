@@ -21,6 +21,7 @@ const App = () => {
       <h1>
         `Greetings`
       </h1>
+      {/* Call the Hello component and use the .map function from the friends array to print a list */}
       {friends.map((myFriend, index) => (
         <Hello key={index} friendName={myFriend.name} friendAge={myFriend.age} />
       ))}
