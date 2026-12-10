@@ -1,25 +1,29 @@
 import React from 'react';
 
-const Hello = (props) => {
-  console.log(props)
+const Hello = (friend) => {
+  console.log(friend)
   return (
     <div>
-      <p>Hello {props.name}, you are {props.age} years old.</p>
+      <p>Hello {friend.friendName}, you are {friend.friendAge} years old.</p>
     </div>
   )
 }
 
 const App = () => {
-  const name = 'Peter'
-  const age = 10
+  const friends = [
+    { name: 'Matt', age: 30 },
+    { name: 'Ryan', age: 25 },
+    { name: 'Rachel', age: 40 }
+  ]
   
   return(
     <div>
       <h1>
         `Greetings`
       </h1>
-      <Hello name={name} age={age} />
-      <Hello name='May' age={22 + 1} />
+      {friends.map((myFriend, index) => (
+        <Hello key={index} friendName={myFriend.name} friendAge={myFriend.age} />
+      ))}
     </div>
   )
 }
