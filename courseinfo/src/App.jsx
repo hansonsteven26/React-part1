@@ -1,30 +1,25 @@
-import React from 'react';
+const App = () => {
+  const course = 'Half Stack application development'
+  const part1 = 'Fundamentals of React'
+  const exercises1 = 10
+  const part2 = 'Using props to pass data'
+  const exercises2 = 7
+  const part3 = 'State of a component'
+  const exercises3 = 14
 
-const Hello = (friend) => {
-  console.log(friend)
   return (
     <div>
-      <p>Hello {friend.friendName}, you are {friend.friendAge} years old.</p>
-    </div>
-  )
-}
-
-const App = () => {
-  const friends = [
-    { name: 'Matt', age: 30 },
-    { name: 'Ryan', age: 25 },
-    { name: 'Rachel', age: 40 }
-  ]
-  
-  return(
-    <div>
-      <h1>
-        `Greetings`
-      </h1>
-      {/* Call the Hello component and use the .map function from the friends array to print a list */}
-      {friends.map((myFriend, index) => (
-        <Hello key={index} friendName={myFriend.name} friendAge={myFriend.age} />
-      ))}
+      <h1>{course}</h1>
+      <p>
+        {part1} {exercises1}
+      </p>
+      <p>
+        {part2} {exercises2}
+      </p>
+      <p>
+        {part3} {exercises3}
+      </p>
+      <p>Number of exercises {exercises1 + exercises2 + exercises3}</p>
     </div>
   )
 }
