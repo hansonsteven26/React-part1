@@ -1,9 +1,9 @@
 import React from 'react';
 
-const Hello = () => {
+const Hello = (props) => {
   return (
     <div>
-      <p>Hello World</p>
+      <p>Hello {props.name}</p>
     </div>
   )
 }
@@ -14,9 +14,9 @@ const App = () => {
       <h1>
         `Greetings`
       </h1>
-      <Hello />
-      <Hello />
-      <Hello />
+      <Hello name='Alice' />
+      <Hello name='Gersh' />
+      <Hello name='John' />
     </div>
   )
 }
