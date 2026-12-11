@@ -25,6 +25,13 @@ const Content = () => {
       )
   }
 
+const Total = () => {
+  const total = Content().courses.reduce((sum, course) => sum + course.exercises, 0)
+  console.log("Total:", total)
+  return (
+    <p>Number of exercises {total}</p>
+  )
+}
 
 const App = () => {
   const course = 'Half Stack application development'
@@ -34,9 +41,7 @@ const App = () => {
     <div>
       <Header course={course} />
       <Content />
-      {/* 
-      <Total ... />
-      <p>Number of exercises {exercises1 + exercises2 + exercises3}</p>  */}
+      <Total />
     </div>
   )
 }
